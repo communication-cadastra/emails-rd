@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<title>Estudo de remuneração</title>
+<!--
+  Estudo de Remuneração (Mérito e Promoção) · Departamento Pessoal
+  Base: Guia de comunicação interna · templates/email-interno/email-interno-cadastra-rd620.html
+  Variáveis do RD: *|PRIMEIRO_NOME|*, *|TIPO-ESTUDO|*, *|COLABORADOR|*, *|DEPARTAMENTO|*, *|DEPARTAMENTO-PROPOSTO|*,
+  *|ADMISSAO|*, *|FUNCAO-ATUAL|*, *|FUNCAO-PROPOSTA|*, *|AUMENTO|*, *|SALARIO-ATUAL|*, *|SALARIO-PROPOSTO|*,
+  *|ENCARGOS-ATUAL|*, *|ENCARGOS-PROPOSTO|*, *|CUSTO-ATUAL|*, *|CUSTO-PROPOSTO|*, *|IMPACTO-MENSAL|*,
+  *|IMPACTO-ANUAL|*, *|ENQUADRAMENTO|*, *|CONTEXTO|*, *|RECOMENDACAO|*
+-->
+<style type="text/css">
+  body { margin: 0 !important; padding: 0 !important; }
+  table { border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+  img { border: 0; outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; }
+  a { text-decoration: none; }
+
+  @media only screen and (max-width: 680px) {
+    .email-wrapper { border: none !important; width: 100% !important; }
+    .logo-top { width: 175px !important; max-width: none !important; }
+    .title-main { font-size: 28px !important; line-height: 1.2 !important; }
+    .px { padding-left: 24px !important; padding-right: 24px !important; }
+    .wave { width: 72px !important; }
+    .icon-sec { width: 72px !important; }
+    .footer-black { padding: 12px 16px !important; }
+    .kpi-val { font-size: 19px !important; }
+    .kpi-cell { padding: 14px 14px !important; }
+    .cmp { font-size: 14px !important; }
+  }
+</style>
+</head>
+<body style="margin: 0; padding: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;">
+
+<!-- Pré-header -->
+<div style="display: none; max-height: 0; overflow: hidden; mso-hide: all; font-size: 1px; line-height: 1px; color: #FFFFFF;">Impacto financeiro, comparativo e parecer técnico de Cargos e Salários.</div>
+
+<table role="presentation" class="email-wrapper" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" style="width: 100%; max-width: 620px; margin: 0 auto; background-color: #FFFFFF; border: 0; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;">
+
+  <!-- 1. BARRA LARANJA SUPERIOR -->
+  <tr>
+    <td class="px" align="left" style="background-color: #FC4707; padding: 14px 32px; text-align: left;">
+      <img class="logo-top" src="https://email-editor-production.s3.amazonaws.com/images/1019128/3logos_cadastra_ad_dax_branco%20%289%29.png" width="165" alt="Cadastra · Adtail · Daxgo" style="width: 165px; max-width: 31%; height: auto; display: block;">
+    </td>
+  </tr>
+
+  <!-- 2. BLOCO PRETO: tags + título | elemento do acervo -->
+  <tr>
+    <td class="px" style="background-color: #000000; padding: 40px 32px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td width="73%" valign="middle" align="left" style="width: 73%; text-align: left;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin: 0 0 18px 0;">
+              <tr>
+                <td style="background-color: #FC4707; color: #FFFFFF; font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; line-height: 1; padding: 5px 10px; border-radius: 3px; text-transform: uppercase;">INTERNO</td>
+                <td width="8" style="width: 8px; font-size: 1px; line-height: 1px;">&nbsp;</td>
+                <td style="border: 1px solid #5E5E5E; color: #DDDDDD; font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; line-height: 1; padding: 4px 9px; border-radius: 3px; text-transform: uppercase;">LIDERANÇA</td>
+              </tr>
+            </table>
+            <h1 class="title-main" style="margin: 0; color: #FFFFFF; font-family: Arial, Helvetica, sans-serif; font-size: 32px; line-height: 1.15; font-weight: 700; letter-spacing: -0.5px; text-align: left;">Estudo de *|TIPO-ESTUDO|*: *|COLABORADOR|*</h1>
+            <p style="margin: 12px 0 0 0; color: #DDDDDD; font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.5; text-align: left;">Para a sua avaliação. Conteúdo confidencial.</p>
+          </td>
+          <td width="27%" valign="middle" align="right" style="width: 27%;">
+            <img class="wave" src="https://email-editor-production.s3.amazonaws.com/images/1019128/Claudinho/forma-elipses-crescentes-branco-400.png" width="90" alt="" style="width: 90px; max-width: 100%; height: auto; display: block; margin-left: auto;">
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- 3. ABERTURA -->
+  <tr>
+    <td class="px" align="left" style="padding: 36px 32px 8px 32px; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.6; color: #333333; text-align: left;">
+      <p style="margin: 0 0 16px 0;">Olá, *|PRIMEIRO_NOME|*!</p>
+      <p style="margin: 0 0 16px 0;"><strong>O estudo de remuneração de *|COLABORADOR|* está pronto para a sua avaliação.</strong></p>
+      <p style="margin: 0 0 16px 0;">Abaixo estão o impacto financeiro, o comparativo entre a situação atual e a proposta e o parecer técnico de Cargos e Salários.</p>
+    </td>
+  </tr>
+
+  <!-- 4. IDENTIFICAÇÃO -->
+  <tr>
+    <td class="px" align="left" style="padding: 8px 32px 0 32px; text-align: left;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #F5F5F5; border-radius: 8px;">
+        <tr>
+          <td width="40%" valign="top" align="left" style="width: 40%; padding: 16px 12px 16px 20px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+            <p style="margin: 0 0 4px 0; font-size: 13px; line-height: 1.3; font-weight: 700; color: #5E5E5E;">Colaborador</p>
+            <p style="margin: 0; font-size: 16px; line-height: 1.4; font-weight: 700; color: #111111;">*|COLABORADOR|*</p>
+          </td>
+          <td width="35%" valign="top" align="left" style="width: 35%; padding: 16px 12px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+            <p style="margin: 0 0 4px 0; font-size: 13px; line-height: 1.3; font-weight: 700; color: #5E5E5E;">Departamento</p>
+            <p style="margin: 0; font-size: 16px; line-height: 1.4; color: #111111;">*|DEPARTAMENTO|*</p>
+          </td>
+          <td width="25%" valign="top" align="left" style="width: 25%; padding: 16px 20px 16px 12px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+            <p style="margin: 0 0 4px 0; font-size: 13px; line-height: 1.3; font-weight: 700; color: #5E5E5E;">Admissão</p>
+            <p style="margin: 0; font-size: 16px; line-height: 1.4; color: #111111;">*|ADMISSAO|*</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- 5. IMPACTO FINANCEIRO -->
+  <tr>
+    <td class="px" align="left" style="padding: 40px 32px 0 32px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+      <p style="margin: 0 0 12px 0; font-size: 20px; line-height: 1.3; font-weight: 700; color: #111111;">Impacto financeiro</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td width="50%" valign="top" style="width: 50%; padding: 0 5px 10px 0;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #F5F5F5; border-radius: 8px;">
+              <tr><td class="kpi-cell" align="left" style="padding: 16px 20px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+                <p style="margin: 0 0 6px 0; font-size: 13px; line-height: 1.3; font-weight: 700; color: #5E5E5E;">Custo mensal atual</p>
+                <p class="kpi-val" style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 700; color: #111111;">*|CUSTO-ATUAL|*</p>
+              </td></tr>
+            </table>
+          </td>
+          <td width="50%" valign="top" style="width: 50%; padding: 0 0 10px 5px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #F5F5F5; border-radius: 8px;">
+              <tr><td class="kpi-cell" align="left" style="padding: 16px 20px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+                <p style="margin: 0 0 6px 0; font-size: 13px; line-height: 1.3; font-weight: 700; color: #5E5E5E;">Custo mensal proposto</p>
+                <p class="kpi-val" style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 700; color: #111111;">*|CUSTO-PROPOSTO|*</p>
+              </td></tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td width="50%" valign="top" style="width: 50%; padding: 0 5px 0 0;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #F5F5F5; border-radius: 8px;">
+              <tr><td class="kpi-cell" align="left" style="padding: 16px 20px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+                <p style="margin: 0 0 6px 0; font-size: 13px; line-height: 1.3; font-weight: 700; color: #5E5E5E;">Impacto mensal</p>
+                <p class="kpi-val" style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 700; color: #111111;">*|IMPACTO-MENSAL|*</p>
+              </td></tr>
+            </table>
+          </td>
+          <td width="50%" valign="top" style="width: 50%; padding: 0 0 0 5px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #000000; border-radius: 8px;">
+              <tr><td class="kpi-cell" align="left" style="padding: 16px 20px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+                <p style="margin: 0 0 6px 0; font-size: 13px; line-height: 1.3; font-weight: 700; color: #DDDDDD;">Impacto anual</p>
+                <p class="kpi-val" style="margin: 0; font-size: 24px; line-height: 1.2; font-weight: 700; color: #FFFFFF;">*|IMPACTO-ANUAL|*</p>
+              </td></tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+      <p style="margin: 12px 0 0 0; font-size: 16px; line-height: 1.6; color: #333333;">Aumento proposto: <strong style="color: #111111;">*|AUMENTO|*</strong> sobre o salário atual.</p>
+    </td>
+  </tr>
+
+  <!-- 6. COMPARATIVO -->
+  <tr>
+    <td class="px" align="left" style="padding: 40px 32px 0 32px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+      <p style="margin: 0 0 12px 0; font-size: 20px; line-height: 1.3; font-weight: 700; color: #111111;">Situação atual e proposta</p>
+      <table role="presentation" class="cmp" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; font-size: 15px; line-height: 1.4; color: #333333;">
+        <tr>
+          <td width="28%" align="left" style="width: 28%; background-color: #111111; padding: 12px 12px 12px 16px; border-radius: 4px 0 0 0;">&nbsp;</td>
+          <td width="36%" align="left" style="width: 36%; background-color: #111111; padding: 12px 8px; color: #FFFFFF; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; text-align: left;">Atual</td>
+          <td width="36%" align="left" style="width: 36%; background-color: #111111; padding: 12px 16px 12px 8px; color: #FFFFFF; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; text-align: left; border-radius: 0 4px 0 0;">Proposta</td>
+        </tr>
+        <tr>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 12px 12px 16px; color: #5E5E5E; text-align: left;">Cargo</td>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 8px; text-align: left;">*|FUNCAO-ATUAL|*</td>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 16px 12px 8px; font-weight: 700; color: #111111; text-align: left;">*|FUNCAO-PROPOSTA|*</td>
+        </tr>
+        <tr>
+          <td align="left" style="background-color: #FCF6F3; padding: 12px 12px 12px 16px; color: #5E5E5E; text-align: left;">Departamento</td>
+          <td align="left" style="background-color: #FCF6F3; padding: 12px 8px; text-align: left;">*|DEPARTAMENTO|*</td>
+          <td align="left" style="background-color: #FCF6F3; padding: 12px 16px 12px 8px; font-weight: 700; color: #111111; text-align: left;">*|DEPARTAMENTO-PROPOSTO|*</td>
+        </tr>
+        <tr>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 12px 12px 16px; color: #5E5E5E; text-align: left;">Salário</td>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 8px; text-align: left;">*|SALARIO-ATUAL|*</td>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 16px 12px 8px; font-weight: 700; color: #111111; text-align: left;">*|SALARIO-PROPOSTO|*</td>
+        </tr>
+        <tr>
+          <td align="left" style="background-color: #FCF6F3; padding: 12px 12px 12px 16px; color: #5E5E5E; text-align: left;">Encargos</td>
+          <td align="left" style="background-color: #FCF6F3; padding: 12px 8px; text-align: left;">*|ENCARGOS-ATUAL|*</td>
+          <td align="left" style="background-color: #FCF6F3; padding: 12px 16px 12px 8px; font-weight: 700; color: #111111; text-align: left;">*|ENCARGOS-PROPOSTO|*</td>
+        </tr>
+        <tr>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 12px 12px 16px; font-weight: 700; color: #111111; text-align: left; border-top: 2px solid #111111;">Custo total</td>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 8px; text-align: left; border-top: 2px solid #111111;">*|CUSTO-ATUAL|*</td>
+          <td align="left" style="background-color: #FFFFFF; padding: 12px 16px 12px 8px; font-weight: 700; color: #111111; text-align: left; border-top: 2px solid #111111;">*|CUSTO-PROPOSTO|*</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- 7. PARECER TÉCNICO -->
+  <tr>
+    <td class="px" align="left" style="padding: 40px 32px 0 32px; font-family: Arial, Helvetica, sans-serif; text-align: left;">
+      <p style="margin: 0 0 12px 0; font-size: 20px; line-height: 1.3; font-weight: 700; color: #111111;">Parecer técnico</p>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.6; color: #333333;">
+        <tr>
+          <td width="28" valign="top" align="left" style="width: 28px; padding: 0 0 16px 0; font-weight: 700; color: #FC4707; text-align: left;">1.</td>
+          <td valign="top" align="left" style="padding: 0 0 16px 0; text-align: left;"><strong style="color: #111111;">Enquadramento</strong><br>*|ENQUADRAMENTO|*</td>
+        </tr>
+        <tr>
+          <td width="28" valign="top" align="left" style="width: 28px; padding: 0 0 16px 0; font-weight: 700; color: #FC4707; text-align: left;">2.</td>
+          <td valign="top" align="left" style="padding: 0 0 16px 0; text-align: left;"><strong style="color: #111111;">Contexto</strong><br>*|CONTEXTO|*</td>
+        </tr>
+        <tr>
+          <td width="28" valign="top" align="left" style="width: 28px; padding: 0; font-weight: 700; color: #FC4707; text-align: left;">3.</td>
+          <td valign="top" align="left" style="padding: 0; text-align: left;"><strong style="color: #111111;">Recomendação</strong><br>*|RECOMENDACAO|*</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- 8. AVISO (bloco de atenção) -->
+  <tr>
+    <td class="px" align="left" style="padding: 32px 32px 40px 32px; text-align: left;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #DDDDDD; border-radius: 8px;">
+        <tr>
+          <td align="left" style="padding: 16px 20px; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 1.5; color: #111111; text-align: left;">
+            Esta análise tem caráter consultivo e orientativo: ela traz subsídios técnicos para apoiar a avaliação da gestão e não determina a movimentação nem reajustes futuros. A decisão deve considerar o contexto, o desempenho e as necessidades da área.
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- 9. BLOCO LARANJA: QUEM PROCURAR -->
+  <tr>
+    <td class="px" style="background-color: #FC4707; padding: 28px 32px;">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td width="76%" valign="middle" align="left" style="width: 76%; padding-right: 12px; font-family: Arial, Helvetica, sans-serif; color: #FFFFFF; text-align: left;">
+            <p style="margin: 0 0 6px 0; font-size: 20px; line-height: 1.3; font-weight: 700;">Quem procurar</p>
+            <p style="margin: 0; font-size: 15px; line-height: 1.5;">Dúvidas sobre este estudo: Departamento Pessoal, respondendo este e-mail ou pelo <a href="https://cadastra.atlassian.net/servicedesk/customer/portal/1761" target="_blank" style="color: #FFFFFF; text-decoration: underline;">portal de chamados no Jira</a>.</p>
+          </td>
+          <td width="24%" valign="middle" align="right" style="width: 24%;">
+            <img class="icon-sec" src="https://email-editor-production.s3.amazonaws.com/images/1019128/icone-duvidas-branco-400.png" width="84" alt="Dúvidas" style="width: 84px; max-width: 100%; height: auto; display: block; margin-left: auto;">
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+
+  <!-- 10. RODAPÉ PRETO -->
+  <tr>
+    <td class="footer-black" style="background-color: #000000; padding: 12px 24px;">
+      <img src="https://email-editor-production.s3.amazonaws.com/images/1019128/logo-rodape-fundo-preto.png" width="100%" alt="People &amp; Culture · Grupo Cadastra" style="width: 100%; max-width: 100%; height: auto; display: block;">
+    </td>
+  </tr>
+
+  <!-- Rodapé legal -->
+  <tr>
+    <td class="px" align="center" style="padding: 20px 32px 24px 32px; font-family: Arial, Helvetica, sans-serif; font-size: 11px; line-height: 1.5; color: #5E5E5E; text-align: center;">
+      Este e-mail foi enviado pelo time de People &amp; Culture do Grupo Cadastra.<br>
+      Rua Lemos Monteiro, 120 - Butantã, São Paulo - SP<br>
+      <a href="*||UNSUBSCRIBE_LINK||*" target="_blank" style="color: #5E5E5E; text-decoration: underline;">Descadastrar</a>
+    </td>
+  </tr>
+
+</table>
+</body>
+</html>
